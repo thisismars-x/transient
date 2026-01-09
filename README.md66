@@ -1,0 +1,12 @@
+--
+In auth.py, avikc.copy@gmail.com:
+    - OAuth implementation
+    - Flask app surrounding it that can be used
+        as reference
+
+
+
+
+
+--
+License: MIT
